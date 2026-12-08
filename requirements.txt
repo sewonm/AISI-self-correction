@@ -1,0 +1,10 @@
+nnsight>=0.8,<0.9
+transformers>=5,<6
+torch>=2.4
+accelerate>=1
+pandas>=2,<4
+numpy>=1.26
+matplotlib>=3.8
+jupyterlab>=4
+ipykernel>=6
+pytest>=8
